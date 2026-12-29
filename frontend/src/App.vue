@@ -75,6 +75,7 @@ import ResultPanel from './components/ResultPanel.vue'
 const SAMPLE_TRANSCRIPT = `Договорились выпустить первую версию в пятницу. Аня подготовит макет, Борис проверит форму. На следующей неделе команда соберётся, чтобы посмотреть на результаты тестирования.`
 const MAX_LENGTH = 100000
 const REQUEST_TIMEOUT_MS = 60000
+const API_URL = (import.meta.env.VITE_API_URL ?? '').replace(/\/$/, '')
 
 const transcript = ref('')
 const summary = ref(null)
@@ -120,7 +121,7 @@ async function createSummary() {
   isLoading.value = true
 
   try {
-    const response = await fetch('/api/summarize', {
+    const response = await fetch(`${API_URL}/api/summarize`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ text: transcript.value }),
