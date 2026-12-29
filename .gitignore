@@ -1,1 +1,25 @@
 .env
+.env.*
+!.env.example
+*.local
+.vscode/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node dependencies and generated output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# Logs and operating system files
+*.log
+.DS_Store
+
+# Personal editor settings
+.idea/
+**/.vscode/settings.json
