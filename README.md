@@ -1,6 +1,6 @@
 # Meeting Recap
 
-<img width="2552" height="1282" alt="Запись-2026-12-29-192812" src="https://github.com/user-attachments/assets/bf2c381c-4000-47c3-b700-338813131f30" />
+<img width="1276" height="641" alt="vercel-demo-hq" src="https://github.com/user-attachments/assets/974e0b62-3747-4079-b291-750d86025023" />
 
 
 Веб-приложение для обработки расшифровки встречи. Оно формирует краткое резюме, список задач и ответственных с помощью LLM через OpenRouter.
